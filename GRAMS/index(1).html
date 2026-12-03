@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Калькулятор</title>
+</head>
+<body>
+<h1>Калькулятор</h1>
+
+<form id="calc-form">
+  <input id="a" type="number" step="any" min="-1000000" max="1000000" required placeholder="Первое число">
+  <input id="b" type="number" step="any" min="-1000000" max="1000000" required placeholder="Второе число">
+
+  <select id="op">
+    <option value="add">Сложение</option>
+    <option value="sub">Вычитание</option>
+    <option value="mul">Умножение</option>
+    <option value="div">Деление</option>
+  </select>
+
+  <button id="calc" type="submit">Вычислить</button>
+</form>
+
+<p id="error"></p>
+<p id="result"></p>
+
+<script src="app.js"></script>
+</body>
+</html>
